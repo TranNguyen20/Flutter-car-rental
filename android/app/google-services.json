@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1016818734761",
+    "project_id": "todo-curd-77608",
+    "storage_bucket": "todo-curd-77608.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016818734761:android:ca6e814ea3f62e21e17bb8",
+        "android_client_info": {
+          "package_name": "com.example.car_rent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGbkKkQZUlUE5_5haRW04wNkUo-FGM6BY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016818734761:android:b2c2b8206a9594d5e17bb8",
+        "android_client_info": {
+          "package_name": "com.example.firebase_todo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGbkKkQZUlUE5_5haRW04wNkUo-FGM6BY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
